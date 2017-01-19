@@ -3,39 +3,53 @@ Welcome to the genVisR_workshop wiki!
 Currently this is just a list of potential topics to cover:
 
 Table of Contents
-Module 1. Introduction to R
-1. Installation
-1. CRAN and Bioconductor
-1. Data types
-1. Reading and writing Data
-1. Data Frames, slicing, and manipulation
-1. Basic control structures
-1. apply family of functions
-1. Additional resources
-Module 2. Introduction to ggplot2
-1. wide vs long format
-1. geom and aes
-1. axis scaling and manipulation
-1. faceting
-1. themes and colours
-1. Additional resources
-Module 3. Introduction to GenVisR
-1. Waterfall plots
-1. TvTi plots
-1. cnSpec plots
-1. cnView plots
-1. lohSpec plots
-1. genCov plots
-Module 4. Genome Browsers
-1. IGV
-1. UCSC
-1. Ensembl
-Module 5. Transcript Visualization
-1. ProteinPaint
-1. CBioportal
-1. GenVisR::lolliplot
-Module 7. Pathway Visualization
-1. KEGG
-2. CytoScape
-Module 8. Circos plots
-Module 9. CIViC
+
+1. Module 1. Introduction to R
+
+* Installation
+* CRAN and Bioconductor
+* Data types
+* Reading and writing Data
+* Data Frames, slicing, and manipulation
+* Basic control structures
+* apply family of functions
+* Additional resources
+
+1. Module 2. Introduction to ggplot2
+
+* wide vs long format
+* geom and aes
+* axis scaling and manipulation
+* faceting
+* themes and colours
+* Additional resources
+
+1. Module 3. Introduction to GenVisR
+
+* Waterfall plots
+* TvTi plots
+* cnSpec plots
+* cnView plots
+* lohSpec plots
+* genCov plots
+
+1. Module 4. Genome Browsers
+
+* IGV
+* UCSC
+* Ensembl
+
+1. Module 5. Transcript Visualization
+
+* ProteinPaint
+* CBioportal
+* GenVisR::lolliplot
+
+1. Module 7. Pathway Visualization
+
+* KEGG
+* CytoScape
+
+1. Module 8. Circos plots
+
+1. Module 9. CIViC

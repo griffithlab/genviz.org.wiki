@@ -1,0 +1,33 @@
+## * R and Rstudio
+
+R is an open source functional programming language developed for statistical computing and graphics. The language includes a number of features which make it ideal for data analysis and visualization and is the primary computing language used in this course.
+
+RStudio in an open source integrated development environment (IDE) written and maintained by RStudio for the R programming language. It is available on all major operating systems and contains a number of features designed to make writing and developing R code more efficient. These features include debugging tools, auto-complete, syntax highlighting.
+
+## * Installation
+
+### R
+
+To use R go to https://www.r-project.org/, select a mirror via the CRAN link located on the top right, download the appropriate binary distribution for your operating system, and follow the on screen instructions when opening the downloaded file.
+
+### Rstudio
+
+Rstudio can be downloaded at https://www.rstudio.com/, select the Products->Rstudio tab within the navigation links at the top, then download the "RStudio Desktop - Open Source Edition", and follow the on screen instructions. Rstudio will automatically detect the current R on your operating system and call the R executable on startup.
+
+## * CRAN and Bioconductor
+
+### CRAN
+
+Part of what makes R an attractive option for data analysis and visualization is the support it receives from a large community of developers. Part of this support comes from users contributing add The Comprehensive R Archive network (CRAN) is a network of servers that stores R, documentation, and many of the packages available for R. To date there are 9,975 [packages on CRAN](https://cran.r-project.org/web/packages/), these packages can be installed by running the following in an R terminal:
+```R
+# install the plyr package by Hadley Wickham
+install.packages("plyr")
+```
+
+## * Data types
+## * Reading and writing data
+## * Data Frames, slicing and manipulation
+## * Counting, aggregating
+## * Basic control structures
+## * Apply family of functions
+3# * Additional resources

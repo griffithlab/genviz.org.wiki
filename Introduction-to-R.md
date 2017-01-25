@@ -18,11 +18,13 @@ Rstudio can be downloaded at https://www.rstudio.com/, select the Products->Rstu
 
 ### CRAN
 
-Part of what makes R an attractive option for data analysis and visualization is the support it receives from a large community of developers. Part of this support comes from users contributing add The Comprehensive R Archive network (CRAN) is a network of servers that stores R, documentation, and many of the packages available for R. To date there are 9,975 [packages on CRAN](https://cran.r-project.org/web/packages/), these packages can be installed by running the following in an R terminal:
+Part of what makes R an attractive option for data analysis and visualization is the support it receives from a large community of developers. Part of this support comes from users contributing additional functions and data to base R through packages. The Comprehensive R Archive network (CRAN) is a network of servers that stores R, documentation, and many of the packages available for R. To date there are 9,975 [packages on CRAN](https://cran.r-project.org/web/packages/), these packages can be installed by running the following in an R terminal:
 ```R
 # install the plyr package by Hadley Wickham
 install.packages("plyr")
 ```
+
+### Bioconductor
 
 ## * Data types
 ## * Reading and writing data

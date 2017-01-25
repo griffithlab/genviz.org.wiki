@@ -4,7 +4,7 @@ Currently this is just a list of potential topics to cover:
 
 Table of Contents
 
-1. Module Introduction to R
+1. Introduction to R
 
     * Installation
     * CRAN and Bioconductor
@@ -15,7 +15,7 @@ Table of Contents
     * apply family of functions
     * Additional resources
 
-1. Module Introduction to ggplot2
+1. Introduction to ggplot2
 
     * wide vs long format
     * geom and aes
@@ -24,7 +24,7 @@ Table of Contents
     * themes and colours
     * Additional resources
 
-1. Module Introduction to GenVisR
+1. Introduction to GenVisR
 
     * Waterfall plots
     * TvTi plots
@@ -33,22 +33,22 @@ Table of Contents
     * lohSpec plots
     * genCov plots
 
-1. Module Genome Browsers
+1. Genome Browsers
 
     * IGV
     * UCSC
     * Ensembl
 
-1. Module Transcript Visualization
+1. Transcript Visualization
 
     * ProteinPaint
     * CBioportal
     * GenVisR::lolliplot
 
-1. Module Pathway Visualization
+1. Pathway Visualization
 
     * KEGG
     * CytoScape
 
-1. Module Circos plots
-1. Module CIViC
+1. Circos plots
+1. CIViC

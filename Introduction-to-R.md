@@ -18,13 +18,29 @@ Rstudio can be downloaded at https://www.rstudio.com/, select the Products->Rstu
 
 ### CRAN
 
-Part of what makes R an attractive option for data analysis and visualization is the support it receives from a large community of developers. Part of this support comes from users contributing additional functions and data to base R through packages. The Comprehensive R Archive network (CRAN) is a network of servers that stores R, documentation, and many of the packages available for R. To date there are 9,975 [packages on CRAN](https://cran.r-project.org/web/packages/), these packages can be installed by running the following in an R terminal:
+Part of what makes R an attractive option for data analysis and visualization is the support it receives from a large community of developers. Part of this support comes from users adding additional functionality to core R via functions and data through packages. The Comprehensive R Archive network (CRAN) is a network of servers that stores R, documentation, and many of the packages available for R. To date there are 9,975 [packages on CRAN](https://cran.r-project.org/web/packages/), these packages can be installed by running the following in an R terminal:
 ```R
 # install the plyr package by Hadley Wickham
 install.packages("plyr")
 ```
 
 ### Bioconductor
+
+Bioconductor is another archive of R packages specific to bioinformatics and genomics. The archive is maintained by the bioconductor core team and is updated bi-annually. To date there are 2,541 [packages available via bioconductor](http://bioconductor.org/packages/release/BiocViews.html#___Software). Packages can be found using biocViews which act as tags for relevant topics. Bioconductor packages can be installed by running the following in an R terminal:
+
+```R
+# Install core bioconductor packages
+source("https://bioconductor.org/biocLite.R")
+biocLite()
+
+# Install specific bioconductor packages
+source("https://bioconductor.org/biocLite.R")
+biocLite("GenomicFeatures")
+
+# upgrade bioconductor
+source("https://bioconductor.org/biocLite.R")
+biocLite("BiocUpgrade")
+```
 
 ## * Data types
 ## * Reading and writing data

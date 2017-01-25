@@ -1,10 +1,10 @@
-## * R and Rstudio
+## R and Rstudio
 
 R is an open source functional programming language developed for statistical computing and graphics. The language includes a number of features which make it ideal for data analysis and visualization and is the primary computing language used in this course.
 
 RStudio in an open source integrated development environment (IDE) written and maintained by RStudio for the R programming language. It is available on all major operating systems and contains a number of features designed to make writing and developing R code more efficient. These features include debugging tools, auto-complete, syntax highlighting.
 
-## * Installation
+## Installation
 
 ### R
 
@@ -14,7 +14,7 @@ To use R go to https://www.r-project.org/, select a mirror via the CRAN link loc
 
 Rstudio can be downloaded at https://www.rstudio.com/, select the Products->Rstudio tab within the navigation links at the top, then download the "RStudio Desktop - Open Source Edition", and follow the on screen instructions. Rstudio will automatically detect the current R on your operating system and call the R executable on startup.
 
-## * CRAN and Bioconductor
+## CRAN and Bioconductor
 
 ### CRAN
 
@@ -42,10 +42,10 @@ source("https://bioconductor.org/biocLite.R")
 biocLite("BiocUpgrade")
 ```
 
-## * Data types
-## * Reading and writing data
-## * Data Frames, slicing and manipulation
-## * Counting, aggregating
-## * Basic control structures
-## * Apply family of functions
-3# * Additional resources
+## Data types
+## Reading and writing data
+## Data Frames, slicing and manipulation
+## Counting, aggregating
+## Basic control structures
+## Apply family of functions
+## Additional resources

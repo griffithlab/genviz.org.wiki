@@ -69,7 +69,7 @@ is.raw(corge)
 
 # complex
 grault <- 4 + 4i
-is.complex(corge)
+is.complex(grault)
 ``` 
 
 ## Data structures

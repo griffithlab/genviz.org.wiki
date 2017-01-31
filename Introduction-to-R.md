@@ -42,9 +42,35 @@ source("https://bioconductor.org/biocLite.R")
 biocLite("BiocUpgrade")
 ```
 
-## Data types
+## Assignment and Data types
 
-When working in any language you need to store values into variables. Defining a variable tells the language to allocate space in memory to store that variable. In R all variables are stored in objects
+When working in any language you need to store values into variables. Defining a variable tells the language to allocate space in memory to store that variable. In R A variable is assigned with the assignment operator "<-" or "=", which assign in the user workspace or the current scope respectively (For the purposes of this course assignment should always occur with the "<-" operator). All variables are stored in objects the least complex of which is the atomic vector, these in turn are of a specific type. There are six main data types which are: "numeric", "integer", "character", "logical", "raw", and "complex". The data type can be checked with the is.foo() family of function which will return a logical vector, alternatively the data type can be determined with the class() function. An example of each data type is shown below:
+```R
+# numeric 
+foo <- 1.0
+is.numeric(foo)
+class(foo)
+
+# integer values are defined by the "L"
+bar <- 1L
+is.integer(bar)
+
+# character, used to represent strings
+baz <- "a"
+is.character(baz)
+
+# logical values are either TRUE or FALSE
+qux <- TRUE
+is.logical(qux)
+
+# the charToRaw() function is used to store the string in a bit format
+corge <- charToRaw("Hello World")
+is.raw(corge)
+
+# complex
+grault <- 4 + 4i
+is.complex(corge)
+``` 
 
 ## Data structures
 

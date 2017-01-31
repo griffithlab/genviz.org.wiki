@@ -2,6 +2,8 @@ Welcome to the genVisR_workshop wiki!
 
 Workshop title: Genomic Data Visualization and Interpretation
 
+Length: 5 days (~ 9AM to 5PM)
+
 Anticipated participants: max 30. 
 
 Target audience: TBD

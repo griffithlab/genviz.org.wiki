@@ -43,6 +43,11 @@ biocLite("BiocUpgrade")
 ```
 
 ## Data types
+
+When working in any language you need to store values into variables. Defining a variable tells the language to allocate space in memory to store that variable. In R all variables are stored in objects
+
+## Data structures
+
 ## Reading and writing data
 ## Data Frames, slicing and manipulation
 ## Counting, aggregating

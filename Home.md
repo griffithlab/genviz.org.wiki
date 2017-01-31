@@ -1,5 +1,13 @@
 Welcome to the genVisR_workshop wiki!
 
+Workshop title: Genomic Data Visualization and Interpretation
+
+Anticipated participants: max 30. 
+
+Target audience: TBD
+
+Required background: TBD
+
 Currently this is just a list of potential topics to cover:
 
 Table of Contents

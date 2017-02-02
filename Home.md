@@ -2,11 +2,13 @@ Welcome to the genVisR_workshop wiki!
 
 Workshop title: Genomic Data Visualization and Interpretation
 
+Topic: Advanced R and bioinformatics applications for visualization and interpretation of genomic data.
+
 Length: 5 days (~ 9AM to 5PM with breaks)
 
 Anticipated participants: max 30. 
 
-Target audience: TBD
+Target audience: Researchers and technical workers with a background in biology and a basic knowledge of linux and R
 
 Required background: TBD
 

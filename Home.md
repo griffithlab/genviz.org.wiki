@@ -66,4 +66,4 @@ Table of Contents
 1. Variant interpretation
 
     * CIViC
-    * another test
+    * ClinVar

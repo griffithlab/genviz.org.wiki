@@ -63,4 +63,6 @@ Table of Contents
     * CytoScape
 
 1. Circos plots
-1. CIViC
+1. Variant interpretation
+
+    * CIViC

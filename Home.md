@@ -45,25 +45,26 @@ Table of Contents
     * lohSpec plots
     * genCov plots
 
-1. Genome Browsers
+1. Genome Visualization
 
     * IGV
     * UCSC
     * Ensembl
+    * Circos
 
-1. Transcript Visualization
+1. Variant annotation and visualization
 
     * ProteinPaint
     * CBioportal
     * GenVisR::lolliplot
+
+1. Variant interpretations
+
+    * CIViC
+    * ClinVar
 
 1. Pathway Visualization
 
     * KEGG
     * CytoScape
 
-1. Circos plots
-1. Variant interpretation
-
-    * CIViC
-    * ClinVar

@@ -6,7 +6,7 @@ Topic: Advanced R and bioinformatics applications for visualization and interpre
 
 Length: 5 days (~ 9AM to 5PM with breaks)
 
-Anticipated participants: max 30. 
+Anticipated participants: max 30.
 
 Target audience: Researchers and technical workers with a background in biology and a basic knowledge of linux and R
 
@@ -66,3 +66,4 @@ Table of Contents
 1. Variant interpretation
 
     * CIViC
+    * another test

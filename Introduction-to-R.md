@@ -100,7 +100,7 @@ myList <- list(c(1:10), matrix(1:10, nrow=2), c("foo", "bar"))
 # extract the first element of the list
 myList[[1]]
 ```
-It is important to cover attributes in our discussion of data structures. All objects can contain attributes which are used to hold metadata regarding the object. An example of attributes an attribute for vectors are names, we can give names to each element within a vector with the names function. Another attribute is a factor, which is used extensively in ggplot2 to determine order. Factors hold metadata regarding the order and the expected values within a vector. they are defined with the factor function() 
+It is important to cover attributes in our discussion of data structures. All objects can contain attributes which are used to hold metadata regarding the object. An example of an attribute for vectors are names, we can give names to each element within a vector with the names function. Another attribute is a factor, which is used extensively in ggplot2 to determine order. Factors hold metadata regarding the order and the expected values within a vector. they are defined with the factor function() 
 ```R
 # create a named vector
 vec <- c("foo"=1, "bar"=2)

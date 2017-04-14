@@ -35,5 +35,3 @@ The Navigation Header is defined in the `_config.yml` file. Navigation header pa
 In General all markdown files should have a `layout:` front matter tag. The exception to this are files in the _posts directory which default to a post layout format. Layouts are defined in the _layouts directory which consist of html files specifying content. Jekyll uses liquid templating and this syntax is commonly seen throughout these html pages. A command such as `{% include post-list.html %}` will look in the _includes directory and add in the html content for post-list.html.
 
 ### Hints and Tips
-
-1. This site has a base url, when adjusting html content for links it might be necessary to take this into account. To add the baseurl to a path use `relative_url` in liquid syntax.

@@ -1,6 +1,6 @@
 ## Overview
 
-This is the github repo for the Genomic Visualization and Interpretations [website](https://griffithlab.github.io/gen-viz-workshop/). The website uses the static site generator [jekyll](https://jekyllrb.com/) and is based on the [Alembic theme](https://github.com/daviddarnes/alembic). Development occurs on the master branch, the live site is located on the gh-pages branch.
+This is the github repo for the Genomic Visualization and Interpretations [website](http://genviz.org). The website uses the static site generator [jekyll](https://jekyllrb.com/) and is based on the [Alembic theme](https://github.com/daviddarnes/alembic). Development occurs on the master branch, the live site is located on the gh-pages branch.
 
 ## Installation
 
@@ -28,7 +28,7 @@ date: 0001-01-01
 ---
 ```
 ### Adjusting The Navigation Header and Pages
-The Navigation Header is defined in the `_config.yml` file. It is important to note that this site has a baseurl at /gen-viz-workshop, as such the Navigation Header will need to take this into account. Navigation header pages are markdown files and are located in the root directory. For example the about page is located at /about.md. All markdown files should have front matter tags, see jekyll docs.
+The Navigation Header is defined in the `_config.yml` file. Navigation header pages are markdown files and are located in the root directory. For example the about page is located at /about.md. All markdown files should have front matter tags, see jekyll docs.
 
 ### _layouts and Page Display
 
